@@ -10,3 +10,6 @@
 - **Finding:** Sandwich had the most leftovers (48). Friday had 128 leftovers, Monday had 42.
 - **Limits:** Only 2 days from 1 week, and no reason for the leftovers is recorded
 - **AI use:** Claude helped write the notebook code, explanations, and this README
+
+## Lab 3
+Lab3_Arizala.ipynb: Covers conditions, loops, dictionaries, CSV files, and debugging in Python.
