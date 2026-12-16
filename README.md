@@ -11,5 +11,5 @@
 - **Limits:** Only 2 days from 1 week, and no reason for the leftovers is recorded
 - **AI use:** Claude helped write the notebook code, explanations, and this README
 
-## Lab 3
+## Lab 3: Python Data Drills
 Lab3_Arizala.ipynb: Covers conditions, loops, dictionaries, CSV files, and debugging in Python.
